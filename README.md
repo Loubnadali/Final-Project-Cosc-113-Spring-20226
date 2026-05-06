@@ -14,12 +14,10 @@
   - Facilitate task delegation within the group.
   - Act as the primary contact for all instructor communications.
 
-- **Proposal Submission**: Submit your project proposal document via the Blackboard submission box by ** December 6, 2024, at 11:59 pm**.
 
 - **Project Requirements**:
   - Choose a project that aligns with the course themes, such as database applications, game development, or applied problem-solving.
   - Projects should have comparable scope and complexity.
-  - While Java Swing/JavaFX tools are recommended, alternative tools may be used with justification.
 
 - **Selecting a Project**:
   - Projects should directly relate to the course material.
